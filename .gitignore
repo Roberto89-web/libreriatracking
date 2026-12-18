@@ -1,0 +1,31 @@
+# --- Third-party code (NOT part of this project, excluded from the repo) ---
+WaypointsNative/
+WaypointsNative.zip
+wow-addon-dev/
+
+# --- Stale working copies (superseded by LibreriaTracker/README*.md) ---
+GUIDA_USO_LibreriaTracker.md
+GUIDA_USO_LibreriaTracker_EN.md
+
+# --- Misnamed old build zip (artifact) ---
+System.IO.FileStream
+
+# --- Screenshot containing in-game character/guild name (kept locally only) ---
+popup-libreria.png
+
+# --- Distribution artifacts (ship via GitHub Releases / CurseForge) ---
+LibreriaTracker.zip
+WaypointsNative.zip
+*.zip
+
+# --- Generated test outputs ---
+test/check_installed.txt
+test/check_out.txt
+
+# --- Node deps for the local test runner ---
+test/node_modules/
+
+# --- OS / editor noise ---
+Thumbs.db
+desktop.ini
+.DS_Store

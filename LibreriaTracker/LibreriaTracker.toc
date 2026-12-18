@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: LibreriaTracker
+## Notes: Traccia i libri della libreria di WoW Forever, le posizioni e le consegne
+## Author: betto_ucci
+## Version: 0.1.44
+## SavedVariables: LibreriaTrackerDB
+## SavedVariablesPerCharacter: LibreriaTrackerCharDB
+
+Data.lua
+MapIDs.lua
+Lang.lua
+Core.lua
+UI.lua
+MapButton.lua
+ZoneNotice.lua
+Commands.lua
